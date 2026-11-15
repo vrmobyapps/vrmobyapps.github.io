@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Security Camera: Old Phone</title>
+<style>
+body{margin:0;background:#0E1113;color:#EEF1F2;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:28px;line-height:1.2}h2{font-size:20px;margin-top:32px}
+p,li{color:#C9D0D3}a{color:#5BD49A}small{color:#8E989D}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid #263035;padding:8px;text-align:left;vertical-align:top}th{color:#A3ACB1}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p><small>App: Security Camera: Old Phone (com.vrmoby.securitycamera) · Developer: VR Moby · Last updated: 15 November 2026</small></p>
+
+<p>This app turns a spare Android phone into a home camera that you watch from your other phone or from a web
+browser on the same Wi-Fi network, and – with Premium – from your other phone when you are away from home. We built
+it so that your video stays between your own devices. There is no user account and nothing is stored in a cloud.</p>
+
+<h2>1. Video, pictures and clips</h2>
+<ul>
+<li><strong>At home:</strong> live video is sent directly over your local network from the camera phone to your viewer phone or browser.</li>
+<li><strong>Away from home (Premium):</strong> live video, events, snapshots and clips are sent from the camera phone to your paired viewer phone over an <strong>end-to-end encrypted</strong> connection. When the two phones cannot connect directly, the encrypted data passes through a relay operated by Cloudflare. The relay only forwards the encrypted data in transit; it cannot see the video and does not store it.</li>
+<li>Video, pictures and clips are never uploaded to us or stored in any cloud service.</li>
+<li>Motion snapshots and clips are stored <strong>only on the camera phone</strong>, in the app's private storage. They are deleted automatically after 24 hours (free) or 30 days (Premium), or when you uninstall the app.</li>
+<li>Pictures or clips you choose to save are stored in your phone's gallery under "SecurityCamera".</li>
+<li>Access to the camera phone requires a 6-digit PIN. Changing the PIN signs out every paired device.</li>
+<li>The app never records audio and never asks for microphone permission.</li>
+<li>While the camera is on, a notification ("Camera active") and a LIVE indicator are always shown. The camera never runs without them.</li>
+</ul>
+
+<h2>2. Permissions</h2>
+<table>
+<tr><th>Permission</th><th>Why</th></tr>
+<tr><td>Camera</td><td>To use the phone as a camera, and to scan the pairing QR code in viewer mode.</td></tr>
+<tr><td>Notifications</td><td>To show the "Camera active" notification and motion alerts.</td></tr>
+<tr><td>Foreground service (camera / connected device)</td><td>To keep the camera running with the screen dimmed (including while a paired viewer watches from away), and to receive motion alerts from your cameras on the same Wi-Fi.</td></tr>
+<tr><td>Receive push messages (Firebase Cloud Messaging)</td><td>To receive motion alerts from your cameras when you are away from home (Premium).</td></tr>
+<tr><td>Network / Wi-Fi state, multicast</td><td>To show the camera's local address and find your cameras on the same network.</td></tr>
+<tr><td>Storage (Android 8–9 only)</td><td>To save snapshots and clips you choose to keep.</td></tr>
+</table>
+
+<h2>3. Data processed by third-party services</h2>
+<p>There are no user accounts, and we do not store your video, pictures or clips on any server. The app uses these services:</p>
+<ul>
+<li><strong>Google Firebase Analytics</strong> – anonymous usage events (for example "onboarding finished", "camera paired", "paywall shown"), app version, device model, OS version, country and an app-instance identifier. No video, images, PINs or addresses are sent. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a></li>
+<li><strong>Google AdMob</strong> (free version, viewer mode only) – shows banner ads and may use the advertising ID and device information. In the EEA/UK you are asked for consent first; you can change it at any time. Premium removes ads. <a href="https://policies.google.com/technologies/ads">How Google uses data from ads</a></li>
+<li><strong>Google Play Billing and RevenueCat</strong> – process subscriptions and purchases. RevenueCat receives a random app user ID and purchase receipts to confirm Premium. We never see your payment details. <a href="https://www.revenuecat.com/privacy">RevenueCat privacy</a></li>
+<li><strong>Google Play In-App Review</strong> – may show Google's rating dialog.</li>
+<li><strong>Firebase Anonymous Authentication</strong> – gives each installation a random anonymous ID so that paired devices can find each other securely. No name, email address or phone number is collected.</li>
+<li><strong>Cloud Firestore (Google)</strong> – the app only reads one public settings document (the address of our Cloudflare service). Nothing about you or your cameras is written there.</li>
+<li><strong>Firebase Cloud Messaging (Google)</strong> – delivers motion alerts to your viewer phone when you are away from home (Premium). It uses a messaging token for your device; the alert contains the camera name and event time, not images.</li>
+<li><strong>Cloudflare</strong> – (a) provides the encrypted relay used when your phones cannot connect directly; it forwards encrypted data in transit only, cannot see the video and does not store it; (b) runs a small service that (i) stores the remote pairing record between a camera phone and a viewer phone (the two anonymous IDs, the camera's ID, a one-way fingerprint of the pairing secret and, for Premium viewers with alerts on, the viewer's Firebase Cloud Messaging token), (ii) passes short connection-setup messages between the two phones while a viewer connects from away (these include the network addresses the phones use to connect; they are forwarded, not stored), (iii) issues temporary connection credentials and (iv) forwards motion alerts to Firebase Cloud Messaging. It checks your anonymous ID and does not store video or images. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy</a></li>
+<li><strong>Google STUN service</strong> – helps the two phones find a direct route to each other. To connect directly, your phones learn each other's network (IP) addresses.</li>
+<li><strong>Firebase Crashlytics</strong> (release builds only) – sends crash reports with the device model, OS version, app version and technical stack traces so we can fix problems. No personal data, video or images are included. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a></li>
+</ul>
+
+<h2>4. Data sharing and selling</h2>
+<p>We do not sell personal data. We do not share video, pictures, clips or PINs with anyone. The services listed above process data only to provide their function for the app.</p>
+
+<h2>5. Data retention and deletion</h2>
+<p>Events are deleted automatically as described above. Uninstalling the app on a phone removes all of its data from that phone. Analytics data is kept by Google according to Firebase's retention settings (maximum 14 months). Crash reports are kept by Firebase Crashlytics for up to 90 days. Connection-setup messages are not stored. Pairing records are kept while your devices are paired. To request deletion of analytics, pairing or purchase data linked to your app installation, contact us.</p>
+
+<h2>6. Your responsibility</h2>
+<p>Use the camera only where you are allowed to, and respect the privacy of others. Tell people in the room that a camera is on, and follow the laws of your country.</p>
+<p><strong>The app must not be used to watch other people without their permission in private spaces (such as a bedroom, bathroom or hotel room).</strong> See also our <a href="terms.html">Terms of Use</a>.</p>
+
+<h2>7. Children</h2>
+<p>The app is not directed to children under 13 and does not knowingly collect their personal data.</p>
+
+<h2>8. Changes</h2>
+<p>We may update this policy. The date at the top shows the latest version.</p>
+
+<h2>9. Contact</h2>
+<p>VR Moby · <a href="mailto:vrmoby@gmail.com">vrmoby@gmail.com</a></p>
+</main>
+</body>
+</html>
