@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Privacy policy and subscription terms for the InvertLens Android app by VR Moby.">
+<meta name="description" content="Privacy policy and subscription terms for the InvertLens app (iOS and Android) by VR Moby.">
 <title>InvertLens — Privacy Policy</title>
 <style>
   :root {
@@ -97,9 +97,10 @@
 
 <header>
   <h1>InvertLens — Privacy Policy</h1>
-  <p class="meta">Effective date: 7 October 2026</p>
+  <p class="meta">Effective date: 18 November 2026 (first version 7 October 2026)</p>
   <p class="meta">Developer: VR Moby · Contact: <a href="mailto:vrmoby@gmail.com">vrmoby@gmail.com</a></p>
-  <p class="meta">App: InvertLens: Negative Camera (Android, package <code>com.vrmoby.invertlens</code>)</p>
+  <p class="meta">App: InvertLens: Negative Camera — iOS (App Store, bundle <code>com.vrmoby.invertlens</code>) and Android (Google Play, package <code>com.vrmoby.invertlens</code>)</p>
+  <p class="meta">Support: <a href="support.html">support.html</a></p>
 </header>
 
 <nav aria-label="Contents">
@@ -130,7 +131,7 @@
     <li>Camera frames are processed on your device and are never uploaded to any server.</li>
     <li>An image is stored only when you tap Save, and it stays in the app's private storage on your device.</li>
     <li>There is no account and no sign-in, and we run no servers of our own.</li>
-    <li>The free version shows one banner ad from Google AdMob. To show that ad, Google's advertising software processes some data, such as your device's advertising ID and IP address. Section 4 explains this.</li>
+    <li>The free version shows ads from Google AdMob: a banner on the camera screen, an occasional full-screen ad after you save or freeze, and an optional rewarded ad you can choose to watch. To show them, Google's advertising software processes some data, such as your device's advertising ID and IP address. Section 4 explains this.</li>
     <li>If you buy InvertLens Plus, no ads are shown and the advertising software is not started.</li>
     <li>The app includes Google's Firebase Analytics and Firebase Crashlytics. They send basic usage statistics (for example that a frame was frozen) and crash reports to Google so we can see how the app is used and fix crashes. They never contain images or anything that identifies you by name. Section 6 explains this.</li>
   </ul>
@@ -142,25 +143,26 @@
   <li><strong>On-device processing.</strong> Camera frames are processed on your device's graphics processor. They are not sent to us or to anyone else, and they are not uploaded to any server.</li>
   <li><strong>Saved only when you choose.</strong> Nothing is recorded while you simply look through the live view. An image is stored only when you tap Save.</li>
   <li><strong>Private storage.</strong> Saved captures are kept in the app's private storage on your device and shown in the in-app gallery.</li>
-  <li><strong>Save to phone.</strong> If you choose "Save to phone", the app copies the selected captures to the <code>Pictures/InvertLens</code> folder on your phone. This happens only when you ask for it. From then on those copies are ordinary pictures on your phone, and other apps you have given photo access to can see them.</li>
-  <li><strong>Share.</strong> If you choose Share, Android's share sheet opens and the image goes to the app you pick. What that app does with it is covered by that app's own privacy policy.</li>
+  <li><strong>Save to phone.</strong> If you choose "Save to phone", the app copies the selected captures to your photo library: on iOS to Photos (the app asks only for permission to <em>add</em> photos and never reads your library), on Android to the <code>Pictures/InvertLens</code> folder. This happens only when you ask for it. From then on those copies are ordinary pictures on your phone, and other apps you have given photo access to can see them.</li>
+  <li><strong>Share.</strong> If you choose Share, the system share sheet opens and the image goes to the app you pick. What that app does with it is covered by that app's own privacy policy.</li>
 </ul>
 <p>The app does not record sound and has no access to your microphone.</p>
 
 <h2 id="permissions">3. Permissions</h2>
-<p>The app requests two Android permissions itself:</p>
+<p><strong>iOS.</strong> The app asks for: <strong>Camera</strong> (live view); <strong>Add to Photos</strong> only when you choose "Save to phone" (add-only; the app cannot read your photos); and the <strong>App Tracking Transparency</strong> question once, before any ad is shown, to decide whether advertising may use your device's advertising identifier (IDFA). If you choose "Ask App Not to Track", ads are still shown but without that identifier. The app does not use location, microphone, contacts, Bluetooth or notifications.</p>
+<p><strong>Android.</strong> The app requests two permissions itself:</p>
 <ul>
   <li><strong>Camera</strong> (<code>CAMERA</code>): needed for the live view. Android asks you to allow it. Without it the app cannot show the camera image.</li>
-  <li><strong>Internet</strong> (<code>INTERNET</code>): used for ads in the free version, for purchases through Google Play, and for sending usage statistics and crash reports to Google Firebase (section 6). The app does not use it to send your images anywhere.</li>
+  <li><strong>Internet</strong> (<code>INTERNET</code>): used for ads in the free version, for purchases through the app store, and for sending usage statistics and crash reports to Google Firebase (section 6). The app does not use it to send your images anywhere.</li>
 </ul>
 <p>The Google components built into the app add some further permissions that Android grants automatically, without a prompt. These include network state (<code>ACCESS_NETWORK_STATE</code>), the advertising ID permission (<code>com.google.android.gms.permission.AD_ID</code>) and Google Play billing (<code>com.android.vending.BILLING</code>).</p>
 <p>The app does not request microphone, location, contacts or storage permissions.</p>
 
 <h2 id="ads">4. Advertising</h2>
-<p>The free version shows one banner ad at the very bottom of the main camera screen. The ad is provided by Google AdMob through the Google Mobile Ads SDK. No other screen shows ads.</p>
+<p>The free version shows ads provided by Google AdMob through the Google Mobile Ads SDK: a banner at the bottom of the camera screen, a full-screen ad shown at most every few minutes after you save or freeze a frame (never on the first captures and never while the camera is starting), and a rewarded ad that you can choose to watch on the Plus screen to try a Plus mode for 15 minutes. The freeze, gallery, settings and Plus screens show no banner.</p>
 <p>To deliver the ad, measure it and protect against fraud, Google may collect and process the following through its SDK:</p>
 <ul>
-  <li><strong>Advertising ID</strong> and similar device identifiers (such as the app set ID).</li>
+  <li><strong>Advertising ID</strong> (IDFA on iOS, only if you allowed tracking; Google advertising ID on Android) and similar device identifiers (such as the app set ID or identifier for vendors).</li>
   <li><strong>IP address</strong>, from which an approximate location (for example country or city) may be derived. The app does not use GPS or request any location permission.</li>
   <li><strong>Device information</strong>, such as device model, operating system version and language.</li>
   <li><strong>Ad interaction data</strong>, such as whether an ad was shown or tapped, and basic app-use signals like app launch.</li>
@@ -180,18 +182,20 @@
 <p>You can change your choice later:</p>
 <ul>
   <li><strong>In the app:</strong> open Settings and tap "Ad privacy choices". This row appears when a consent choice applies to you.</li>
-  <li><strong>On your phone:</strong> in Android's settings, open the Ads section (usually under Privacy or Google) and choose "Delete advertising ID". You can also reset the ID there. The exact path differs between devices and Android versions.</li>
+  <li><strong>On your iPhone:</strong> Settings › Privacy &amp; Security › Tracking lets you allow or deny tracking for InvertLens at any time; Settings › Privacy &amp; Security › Apple Advertising controls Apple's own personalised ads.</li>
+  <li><strong>On your Android phone:</strong> in Android's settings, open the Ads section (usually under Privacy or Google) and choose "Delete advertising ID". You can also reset the ID there. The exact path differs between devices and Android versions.</li>
   <li><strong>In your Google account:</strong> manage ad personalisation at <a href="https://adssettings.google.com" rel="noopener">https://adssettings.google.com</a>.</li>
 </ul>
 
 <h2 id="analytics">6. Analytics and crash reports</h2>
-<p>Since version 1.0.1 the app includes two Google services from the Firebase platform: <strong>Firebase Analytics</strong> (Google Analytics for Firebase) and <strong>Firebase Crashlytics</strong>. Both are present in the free version and in InvertLens Plus. They are configured with the app's Firebase project settings, and the data they collect goes directly from your device to Google.</p>
-<p><strong>Firebase Analytics.</strong> We use it to understand, in aggregate, how the app is used. The app logs only these four events of its own:</p>
+<p>The app includes two Google services from the Firebase platform: <strong>Firebase Analytics</strong> (Google Analytics for Firebase) and <strong>Firebase Crashlytics</strong>. Both are present in the free version and in InvertLens Plus. They are configured with the app's Firebase project settings, and the data they collect goes directly from your device to Google.</p>
+<p><strong>Firebase Analytics.</strong> We use it to understand, in aggregate, how the app is used. The app logs events of its own about what you do in the app, for example:</p>
 <ul>
-  <li><code>first_frame</code>: the first live camera frame was shown in a session.</li>
-  <li><code>capture</code>: you froze a frame. It carries the name of the view mode that was active (for example Negative).</li>
-  <li><code>paywall_view</code>: the Plus screen was opened. It carries the reason it opened (for example that a Plus-only mode was tapped).</li>
-  <li><code>purchase</code>: a Plus purchase was completed. It carries the product identifier (for example monthly or yearly).</li>
+  <li>that the live camera view started, and which view mode or pipeline was used;</li>
+  <li>that you froze, saved or shared a frame (with the view mode, never the image);</li>
+  <li>that the Plus screen was opened, which plan was selected, and whether a purchase, trial, restore or rewarded ad was started or completed (with the product identifier and, for purchases, the price and currency shown by the store);</li>
+  <li>that an ad was requested, shown, skipped or failed, and the camera permission answer;</li>
+  <li>technical events such as a camera start failure, with the device model and system version.</li>
 </ul>
 <p>These events contain no personal data and no images. Firebase Analytics also collects its standard automatic data: a randomly generated app instance ID, events such as app open and screen engagement, device model, operating system version, language, approximate country derived from your IP address, and the app version. Analytics is switched off in our development builds, so only the published app sends it.</p>
 <p><strong>Firebase Crashlytics.</strong> If the app crashes, whether in its native code or in its JavaScript code, a crash report is sent to Google Firebase the next time the app starts. The report contains the stack trace, device model, operating system version, app version, available memory and storage, and a Crashlytics installation identifier. It contains no images, and we do not attach any user identifier of our own. We use these reports only to find and fix crashes.</p>
@@ -203,11 +207,11 @@
 </ul>
 
 <h2 id="purchases">7. Purchases</h2>
-<p>InvertLens Plus is optional and is sold through Google Play Billing. Payment is handled entirely by Google Play. The app never sees or stores your card details or other payment information.</p>
-<p>Google Play tells the app on your device whether Plus is active. The app stores that status locally so it can unlock the Plus features and hide ads. We do not keep purchase records on any server of ours. Google processes purchase data under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+<p>InvertLens Plus is optional and is sold through the app store of your platform: Apple's App Store (StoreKit) on iOS and Google Play Billing on Android. Payment is handled entirely by Apple or Google. The app never sees or stores your card details or other payment information.</p>
+<p>The store tells the app on your device whether Plus is active. The app stores that status locally so it can unlock the Plus features and hide ads. We do not keep purchase records on any server of ours. Apple processes purchase data under the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a> and Google under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
 
 <h2 id="rating">8. Rating prompt and feedback</h2>
-<p><strong>Rating prompt.</strong> After your third saved capture the app may show a one-time card inviting you to rate it. If you agree, the rating window is shown by Google Play (Google Play In-App Review). Rating is optional, and your rating or review is submitted to Google Play, not to us directly.</p>
+<p><strong>Rating prompt.</strong> After your third capture the app may show a one-time card inviting you to rate it. If you agree, the rating window is shown by the system (App Store on iOS, Google Play In-App Review on Android). Rating is optional, and your rating or review is submitted to the store, not to us directly.</p>
 <p><strong>Feedback email.</strong> If you tap "Send feedback" or "Contact us", your own email app opens with a draft addressed to <a href="mailto:vrmoby@gmail.com">vrmoby@gmail.com</a>. Nothing is sent unless you send the email yourself. If you do, we receive your email address and whatever you wrote, as with any email, and we use it only to read and answer your message.</p>
 
 <h2 id="device-data">9. Data stored on your device</h2>
@@ -219,7 +223,8 @@
       <li>A flag that records that the camera permission prompt has already been shown.</li>
   <li>A flag that records that you completed the introduction screens.</li>
   <li>The cached Plus status.</li>
-  <li>A counter of how many captures you have saved, used to show the one-time rating card after the third save.</li>
+  <li>Counters of captures and saves, used to show the one-time rating card and to decide when the Plus screen or a full-screen ad may be shown.</li>
+  <li>Your ad consent choice and, on iOS, whether the one-time exit offer has already been shown.</li>
 </ul>
 <p>Google's components may also store their own data on the device, such as your ad consent choice, the Firebase Analytics app instance ID, the Crashlytics installation identifier, and any events or crash reports waiting to be sent.</p>
 
@@ -227,9 +232,9 @@
 <p>We hold no personal data about you on servers of our own, so there is nothing for us to retain or delete on our side, apart from any email you choose to send us. Analytics data and crash reports are held by Google on our behalf for the periods below.</p>
 <ul>
   <li><strong>Captures:</strong> delete them at any time in the in-app gallery (select one, several or all, then delete).</li>
-  <li><strong>Everything in the app:</strong> uninstalling the app deletes the in-app gallery and the other data listed in section 9. You can also clear the app's storage in Android's settings.</li>
-  <li><strong>Copies made with "Save to phone":</strong> these are in <code>Pictures/InvertLens</code> on your phone and stay there until you delete them with your gallery or file manager, even after you uninstall the app.</li>
-  <li><strong>Advertising data:</strong> this is held by Google. You can delete or reset your advertising ID in Android's settings and manage your data in your Google account.</li>
+  <li><strong>Everything in the app:</strong> deleting the app removes the in-app gallery and the other data listed in section 9. On Android you can also clear the app's storage in the system settings.</li>
+  <li><strong>Copies made with "Save to phone":</strong> these are in Photos (iOS) or <code>Pictures/InvertLens</code> (Android) and stay there until you delete them, even after you uninstall the app.</li>
+  <li><strong>Advertising data:</strong> this is held by Google. On iOS you can withdraw tracking permission in Settings › Privacy &amp; Security › Tracking; on Android you can delete or reset your advertising ID in the system settings. You can manage your data in your Google account.</li>
   <li><strong>Analytics data:</strong> this is held by Google Firebase under the retention settings of our Firebase project. We have set event-level data retention to 2 months, after which Google deletes it; aggregated reports may be kept longer. Uninstalling the app ends collection, and reinstalling creates a new app instance ID that is not linked to the old one. Resetting your advertising ID also breaks any link Google may have made between analytics data and that ID.</li>
   <li><strong>Crash reports:</strong> these are retained by Firebase Crashlytics for 90 days and then deleted by Google.</li>
   <li><strong>Emails you sent us:</strong> ask us at any time and we will delete them.</li>
@@ -258,16 +263,16 @@ Email: <a href="mailto:vrmoby@gmail.com">vrmoby@gmail.com</a></p>
 <h2 id="terms">15. Subscription terms</h2>
 <ul>
   <li>InvertLens Plus is optional. The app's free features work without it.</li>
-  <li>Plus removes ads, unlocks the Mono Negative and Edge Glow modes and removes the 20-capture limit of the in-app gallery.</li>
-  <li>Plus is offered as a monthly subscription, a yearly subscription or a one-time lifetime purchase.</li>
-  <li>Monthly and yearly subscriptions renew automatically until you cancel them. You can cancel at any time in Google Play › Subscriptions. After you cancel, Plus stays active until the end of the period you already paid for.</li>
-  <li>The lifetime option is a single purchase and does not renew.</li>
-  <li>Prices are provided by Google Play and shown in the app before you buy.</li>
-  <li>Payments and refunds are handled by Google Play and follow Google Play's refund policy.</li>
+  <li>Plus removes ads and the watermark on exported images, unlocks the Mono Negative and Edge Glow modes and removes the capture limit of the in-app gallery.</li>
+  <li>Plus is offered as a yearly auto-renewing subscription (with a free trial for new subscribers where offered) or as a one-time lifetime purchase. A discounted one-time lifetime offer may be shown once.</li>
+  <li>The yearly subscription renews automatically at the price shown until you cancel it. On iOS the amount is charged to your Apple Account and you can cancel in Settings › Apple Account › Subscriptions at least 24 hours before the current period ends; on Android you can cancel in Google Play › Subscriptions. After you cancel, Plus stays active until the end of the period you already paid for. If a free trial applies, cancel before it ends and you will not be charged.</li>
+  <li>The lifetime options are single purchases and do not renew.</li>
+  <li>Prices are provided by the App Store or Google Play and shown in the app before you buy. "Restore purchase" on the Plus screen restores a purchase made with the same store account.</li>
+  <li>Payments and refunds are handled by Apple or Google under their store terms. On iOS the app is licensed under <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Apple's standard End User License Agreement</a>.</li>
 </ul>
 
 <footer>
-  <p>© 2026 VR Moby. InvertLens version 1.0.1.</p>
+  <p>© 2026 VR Moby. InvertLens version 1.0.7.</p>
 </footer>
 
 </main>
