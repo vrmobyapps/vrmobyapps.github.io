@@ -27,7 +27,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid 
 <main>
 <nav class="lang"><a href="privacy.html" hreflang="en" aria-current="page">English</a><a href="privacy-tr.html" hreflang="tr">Türkçe</a><a href="privacy-de.html" hreflang="de">Deutsch</a><a href="privacy-es.html" hreflang="es">Español</a><a href="privacy-pt-BR.html" hreflang="pt-BR">Português</a><a href="privacy-fr.html" hreflang="fr">Français</a><a href="privacy-it.html" hreflang="it">Italiano</a><a href="privacy-ru.html" hreflang="ru">Русский</a><a href="privacy-id.html" hreflang="id">Bahasa Indonesia</a><a href="privacy-hi.html" hreflang="hi">हिन्दी</a></nav>
 <h1>Privacy Policy</h1>
-<p><small>App: Security Camera: Old Phone (com.vrmoby.securitycamera) · Developer: VR Moby · Last updated: 25 November 2026</small></p>
+<p><small>App: Security Camera: Old Phone (com.vrmoby.securitycamera) · Developer: VR Moby · Last updated: 28 November 2026</small></p>
+<p>The app is available for Android and for iPhone. Where the iPhone version works differently, this policy says so.</p>
 
 <p>This app turns a spare Android phone into a home camera that you watch from your other phone or from a web
 browser. On the same Wi-Fi network the video goes directly between your devices. With Premium you can also watch
@@ -56,6 +57,8 @@ devices: there is no user account and video is never recorded or stored on a ser
 <tr><td>Receive push messages (Firebase Cloud Messaging)</td><td>To receive motion alerts from your cameras when you are away from home (Premium).</td></tr>
 <tr><td>Network / Wi-Fi state, multicast</td><td>To show the camera's local address and find your cameras on the same network.</td></tr>
 <tr><td>Storage (Android 8–9 only)</td><td>To save snapshots and clips you choose to keep.</td></tr>
+<tr><td>Local network (iPhone)</td><td>To find your cameras and connect to them on the same Wi-Fi network.</td></tr>
+<tr><td>Photos, add only (iPhone)</td><td>To save snapshots you choose to keep to your photo library. The app cannot read your photos.</td></tr>
 </table>
 
 <h2>3. Data processed by third-party services</h2>
@@ -65,9 +68,11 @@ devices: there is no user account and video is never recorded or stored on a ser
 <li><strong>Google AdMob</strong> (free version, viewer mode only) – shows banner ads and may use the advertising ID and device information. In the EEA/UK you are asked for consent first; you can change it at any time. Premium removes ads. <a href="https://policies.google.com/technologies/ads">How Google uses data from ads</a></li>
 <li><strong>Google Play Billing and RevenueCat</strong> – process subscriptions and purchases. RevenueCat receives a random app user ID and purchase receipts to confirm Premium. We never see your payment details. <a href="https://www.revenuecat.com/privacy">RevenueCat privacy</a></li>
 <li><strong>Google Play In-App Review</strong> – may show Google's rating dialog.</li>
+<li><strong>Apple App Store and RevenueCat (iPhone)</strong> – on iPhone, purchases are processed by Apple. RevenueCat receives a random app user ID and the purchase receipt to confirm Premium. We never see your payment details. Apple may show its rating dialog.</li>
 <li><strong>Firebase Anonymous Authentication</strong> – gives each installation a random anonymous ID so that paired devices can find each other securely. No name, email address or phone number is collected.</li>
 <li><strong>Cloud Firestore (Google)</strong> – the app only reads one public settings document (the address of our Cloudflare service). Nothing about you or your cameras is written there.</li>
 <li><strong>Firebase Cloud Messaging (Google)</strong> – delivers motion alerts to your viewer phone when you are away from home (Premium). It uses a messaging token for your device; the alert contains the camera name and event time, not images.</li>
+<li><strong>Apple Push Notification service (iPhone)</strong> – on iPhone, motion alerts are delivered through Firebase Cloud Messaging and Apple's push service, also on the free plan. The alert contains the camera name and event time, not images. The camera iPhone may also send a "camera paused" alert to your viewers when its app leaves the screen.</li>
 <li><strong>Cloudflare</strong> – our service runs on Cloudflare at <strong>cam.oldphonecam.com</strong> (older app versions use securitycamera-remote.vrmoby.workers.dev). It (i) stores the remote pairing record between a camera phone and a viewer (the anonymous IDs, the camera's ID, a one-way fingerprint of the pairing secret and, for Premium viewers with alerts on, the viewer's Firebase Cloud Messaging token); (ii) for browser links, stores a one-way fingerprint of each link, its expiry date and whether the camera has Premium; (iii) passes short connection-setup messages between the devices while a viewer connects (these include the network addresses the devices use to connect; they are forwarded, not stored); (iv) issues temporary connection credentials; (v) forwards motion alerts to Firebase Cloud Messaging; and (vi) keeps daily totals for the browser viewer (for example the number of successful connections) without any identifiers. As the network provider, Cloudflare processes the IP addresses of requests to deliver the service. Cloudflare also provides the encrypted relay used when your devices cannot connect directly; it forwards encrypted data in transit only, cannot see the video and does not store it. Video and images are never stored. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy</a></li>
 <li><strong>Google STUN service</strong> – helps the two devices find a direct route to each other. To connect directly, your devices learn each other's network (IP) addresses.</li>
 <li><strong>Firebase Crashlytics</strong> (release builds only) – sends crash reports with the device model, OS version, app version and technical stack traces so we can fix problems. No personal data, video or images are included. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a></li>
